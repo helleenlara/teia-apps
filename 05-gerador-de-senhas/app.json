@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Gerador de Senhas Seguras",
+    "slug": "gerador-de-senhas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {}
+  }
+}
